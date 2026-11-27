@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": { "mr": "भाजपा जिल्हा कार्यकारिणी बैठक", "en": "BJP District Executive Meeting" },
+    "date": "२०२५-०१-१५",
+    "dateEn": "15 January 2025",
+    "time": "सकाळी ११:०० वाजता",
+    "timeEn": "11:00 AM",
+    "venue": { "mr": "भाजपा जिल्हा कार्यालय, अहिल्यानगर", "en": "BJP District Office, Ahilyanagar" },
+    "description": { "mr": "जिल्हा कार्यकारिणी बैठकीत येणाऱ्या निवडणुकांच्या तयारीवर चर्चा होणार आहे.", "en": "The district executive meeting will discuss preparations for upcoming elections." },
+    "image": "/asset/WhatsApp Image 2026-11-27 at 5.58.10 PM (1).jpeg",
+    "category": { "mr": "बैठक", "en": "Meeting" }
+  },
+  {
+    "id": 2,
+    "title": { "mr": "कोपरगाव विकास मेळावा", "en": "Kopargaon Development Rally" },
+    "date": "२०२५-०२-०१",
+    "dateEn": "1 February 2025",
+    "time": "दुपारी ३:०० वाजता",
+    "timeEn": "3:00 PM",
+    "venue": { "mr": "कोपरगाव नगर परिषद मैदान", "en": "Kopargaon Municipal Council Ground" },
+    "description": { "mr": "कोपरगाव तालुक्याच्या विकासासाठी जनमेळावा आयोजित करण्यात येत आहे.", "en": "A public rally is being organized for the development of Kopargaon taluka." },
+    "image": "/asset/WhatsApp Image 2026-11-27 at 5.58.08 PM (2).jpeg",
+    "category": { "mr": "मेळावा", "en": "Rally" }
+  }
+]

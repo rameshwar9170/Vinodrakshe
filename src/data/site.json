@@ -1,0 +1,31 @@
+{
+  "name": "विनोद अण्णा राक्षे",
+  "nameEn": "Vinod Anna Rakshe",
+  "namePlaceholder": false,
+  "tagline": "नेहमी जनतेच्या सेवेत, विकासाच्या मार्गावर!",
+  "taglineEn": "Always in the Service of the People, on the Path of Progress!",
+  "currentPost": "उपाध्यक्ष, भारतीय जनता पार्टी, अहिल्यानगर (२०२०–२०२६)",
+  "currentPostEn": "Vice President, BJP Ahilyanagar (2020–2026)",
+  "formerPost": "नगराध्यक्ष, कोपरगाव नगर परिषद (२०११–२०१४)",
+  "formerPostEn": "Mayor, Kopargaon Municipal Council (2011–2014)",
+  "phone": "[PHONE_PLACEHOLDER]",
+  "whatsapp": "[PHONE_PLACEHOLDER]",
+  "email": "[EMAIL_PLACEHOLDER]",
+  "address": "कोपरगाव, अहिल्यानगर, महाराष्ट्र ४२३५०१",
+  "addressEn": "Kopargaon, Ahilyanagar, Maharashtra 423501",
+  "domain": "[DOMAIN].in",
+  "socials": {
+    "facebook": "[FB_URL]",
+    "instagram": "[IG_URL]",
+    "x": "[X_URL]",
+    "youtube": "[YT_URL]"
+  },
+  "bio": {
+    "mr": "कोपरगावच्या मातीत जन्मलेले आणि जनसेवेला वाहून घेतलेले, विनोद अण्णा राक्षे हे महाराष्ट्राच्या राजकारणातील एक विश्वासू आणि समर्पित नेते आहेत. विद्यार्थी संघटनेपासून सुरू झालेला त्यांचा प्रवास आज भाजपाच्या अहिल्यानगर जिल्ह्याच्या नेतृत्वापर्यंत पोहोचला आहे.",
+    "en": "Born in the soil of Kopargaon and dedicated to public service, Vinod Anna Rakshe is a trusted and committed leader in Maharashtra's political landscape. His journey, which began in student organizations, has now reached the leadership of BJP's Ahilyanagar district."
+  },
+  "vision": {
+    "mr": "प्रत्येक नागरिकाला न्याय, प्रत्येक कुटुंबाला विकास, आणि कोपरगावला महाराष्ट्रात अग्रस्थान.",
+    "en": "Justice for every citizen, development for every family, and Kopargaon at the forefront of Maharashtra."
+  }
+}

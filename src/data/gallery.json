@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.08 PM.jpeg",
+    "alt": { "mr": "सोनू सूद यांच्यासोबत समाजकार्य चर्चा", "en": "Social work discussion with Sonu Sood" },
+    "category": "samajkarya",
+    "categoryLabel": { "mr": "समाजकार्य", "en": "Social Work" },
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "id": 2,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.08 PM (1).jpeg",
+    "alt": { "mr": "विद्याप्रबोधिनी प्राथमिक शाळा, कोपरगाव – शैक्षणिक साहित्य वाटप", "en": "Vidyaprabodhini Primary School, Kopargaon – Educational material distribution" },
+    "category": "samajkarya",
+    "categoryLabel": { "mr": "समाजकार्य", "en": "Social Work" },
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "id": 3,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.09 PM.jpeg",
+    "alt": { "mr": "शाळा प्रवेशोत्सव – विद्यार्थिनींना पुस्तके वाटप", "en": "School welcome ceremony – Book distribution to students" },
+    "category": "samajkarya",
+    "categoryLabel": { "mr": "समाजकार्य", "en": "Social Work" },
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "id": 4,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.09 PM (2).jpeg",
+    "alt": { "mr": "सत्कार समारंभ – मान्यवरांच्या हस्ते सन्मान", "en": "Felicitation ceremony with dignitaries" },
+    "category": "events",
+    "categoryLabel": { "mr": "कार्यक्रम", "en": "Events" },
+    "width": 900,
+    "height": 1600
+  },
+  {
+    "id": 5,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.10 PM.jpeg",
+    "alt": { "mr": "जनसभा व पदाधिकारी संमेलन", "en": "Public assembly and office bearers convention" },
+    "category": "rally",
+    "categoryLabel": { "mr": "जनसभा", "en": "Rally" },
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "id": 6,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.09 PM (1).jpeg",
+    "alt": { "mr": "पदाधिकारी व कार्यकर्त्यांसोबत बैठक", "en": "Meeting with party leaders and workers" },
+    "category": "events",
+    "categoryLabel": { "mr": "कार्यक्रम", "en": "Events" },
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "id": 7,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.10 PM (1).jpeg",
+    "alt": { "mr": "वरिष्ठ नेत्यांसोबत राजकीय संवाद", "en": "Political interaction with senior leaders" },
+    "category": "rally",
+    "categoryLabel": { "mr": "जनसभा", "en": "Rally" },
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "id": 8,
+    "src": "/asset/WhatsApp Image 2026-11-27 at 5.58.08 PM (2).jpeg",
+    "alt": { "mr": "कार्यक्रमातील विशेष उपस्थिती", "en": "Special presence at public event" },
+    "category": "events",
+    "categoryLabel": { "mr": "कार्यक्रम", "en": "Events" },
+    "width": 1080,
+    "height": 1440
+  }
+]

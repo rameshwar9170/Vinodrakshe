@@ -1,0 +1,20 @@
+[
+  {
+    "id": "seva",
+    "icon": "🤝",
+    "title": { "mr": "जनसेवा", "en": "Public Service" },
+    "description": { "mr": "प्रत्येक नागरिकाच्या प्रश्नासाठी उपलब्ध. गरजूंना थेट मदत हाच आमचा धर्म.", "en": "Available for every citizen's issue. Directly helping the needy is our religion." }
+  },
+  {
+    "id": "vikas",
+    "icon": "🏗️",
+    "title": { "mr": "विकास", "en": "Development" },
+    "description": { "mr": "कोपरगाव व अहिल्यानगरच्या सर्वांगीण विकासासाठी अखंड प्रयत्न.", "en": "Continuous efforts for the overall development of Kopargaon and Ahilyanagar." }
+  },
+  {
+    "id": "nyay",
+    "icon": "⚖️",
+    "title": { "mr": "न्याय", "en": "Justice" },
+    "description": { "mr": "सामाजिक न्याय, शिक्षण व आरोग्यासाठी सदैव तत्पर नेतृत्व.", "en": "Leadership always ready for social justice, education and health." }
+  }
+]

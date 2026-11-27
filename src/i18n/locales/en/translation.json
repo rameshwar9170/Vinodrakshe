@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "samajkarya": "Social Work",
+    "gallery": "Gallery",
+    "news": "News",
+    "events": "Events",
+    "contact": "Contact",
+    "help": "Get Help"
+  },
+  "hero": {
+    "cta_learn": "Learn More",
+    "cta_contact": "Contact Us",
+    "scroll": "Scroll Down"
+  },
+  "sections": {
+    "pillars": "Pillars of Leadership",
+    "about": "About",
+    "timeline": "Political Journey",
+    "samajkarya": "Social Work",
+    "news": "Latest News",
+    "gallery": "Photo Gallery",
+    "contact": "Contact Us",
+    "events": "Upcoming Events",
+    "volunteer": "Become a Volunteer"
+  },
+  "stats": {
+    "years_service": "Years of Service",
+    "patients_helped": "Patients Helped",
+    "students_mobiles": "Students Given Mobiles",
+    "villages_served": "Villages Served"
+  },
+  "buttons": {
+    "read_more": "Read More",
+    "view_all": "View All",
+    "submit": "Submit",
+    "whatsapp": "Contact on WhatsApp",
+    "share": "Share",
+    "back": "Go Back",
+    "volunteer": "Volunteer Registration"
+  },
+  "form": {
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "message": "Message",
+    "issue_type": "Type of Issue",
+    "issue_types": {
+      "general": "General Inquiry",
+      "complaint": "Complaint",
+      "help": "Need Help",
+      "suggestion": "Suggestion",
+      "other": "Other"
+    },
+    "submit": "Submit",
+    "success": "Your message has been sent! We will contact you soon.",
+    "error": "Something went wrong. Please try again.",
+    "required": "This is required",
+    "invalid_phone": "Enter a valid phone number",
+    "invalid_email": "Enter a valid email"
+  },
+  "samajkarya": {
+    "stories_title": "Stories of Changed Lives",
+    "consent_note": "Information published with individuals' consent.",
+    "category": "Category",
+    "location": "Location",
+    "age": "Age",
+    "condition": "Condition"
+  },
+  "gallery": {
+    "all": "All",
+    "events": "Events",
+    "samajkarya": "Social Work",
+    "rally": "Rally",
+    "close": "Close"
+  },
+  "contact": {
+    "address_label": "Office Address",
+    "phone_label": "Phone",
+    "email_label": "Email",
+    "map_label": "Map"
+  },
+  "footer": {
+    "rights": "All Rights Reserved.",
+    "made_with": "❤️ Made for Maharashtra",
+    "quick_links": "Quick Links",
+    "follow": "Follow Us",
+    "disclaimer": "Information on this website is for informational purposes only."
+  },
+  "not_found": {
+    "title": "Page Not Found",
+    "message": "The page you are looking for does not exist.",
+    "home": "Go to Homepage"
+  },
+  "admin": {
+    "login": "Login",
+    "password": "Password",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "news": "News",
+    "gallery": "Gallery",
+    "stories": "Stories",
+    "events": "Events",
+    "add": "Add New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}

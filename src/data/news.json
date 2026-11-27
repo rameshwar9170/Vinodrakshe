@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "slug": "bjp-ahilyanagar-convention",
+    "title": { "mr": "भाजपा अहिल्यानगर जिल्हा अधिवेशन", "en": "BJP Ahilyanagar District Convention" },
+    "date": "२०२४",
+    "dateEn": "2024",
+    "summary": { "mr": "अहिल्यानगर जिल्हा भाजपाचे वार्षिक अधिवेशन संपन्न. जिल्ह्याच्या विकासासाठी ठोस आराखडा तयार करण्यात आला.", "en": "Ahilyanagar District BJP's annual convention concluded. A concrete plan for the district's development was prepared." },
+    "content": { "mr": "अहिल्यानगर जिल्हा भाजपाचे वार्षिक अधिवेशन संपन्न झाले. जिल्ह्याच्या विकासासाठी ठोस आराखडा तयार करण्यात आला. या अधिवेशनात जिल्ह्यातील सर्व पदाधिकारी उपस्थित होते.", "en": "The Ahilyanagar District BJP's annual convention concluded. A concrete plan for the district's development was prepared. All office bearers of the district were present at this convention." },
+    "image": "/asset/WhatsApp Image 2026-11-27 at 5.58.10 PM.jpeg",
+    "category": { "mr": "राजकारण", "en": "Politics" },
+    "featured": true
+  },
+  {
+    "id": 2,
+    "slug": "kopargaon-development-initiative",
+    "title": { "mr": "कोपरगाव विकास उपक्रम – नव्या योजनांची घोषणा", "en": "Kopargaon Development Initiative – Announcement of New Schemes" },
+    "date": "२०२४",
+    "dateEn": "2024",
+    "summary": { "mr": "कोपरगाव तालुक्याच्या विकासासाठी नव्या योजनांची घोषणा. रस्ते, पाणी व शिक्षणावर भर.", "en": "Announcement of new schemes for the development of Kopargaon taluka. Emphasis on roads, water and education." },
+    "content": { "mr": "कोपरगाव तालुक्याच्या सर्वांगीण विकासासाठी अनेक नव्या योजनांची घोषणा करण्यात आली. रस्ते सुधारणा, पाणीपुरवठा आणि शिक्षण क्षेत्रावर विशेष लक्ष देण्यात येणार आहे.", "en": "Several new schemes were announced for the overall development of Kopargaon taluka. Special attention will be paid to road improvement, water supply and the education sector." },
+    "image": "/asset/WhatsApp Image 2026-11-27 at 5.58.09 PM (1).jpeg",
+    "category": { "mr": "विकास", "en": "Development" },
+    "featured": false
+  },
+  {
+    "id": 3,
+    "slug": "social-work-award",
+    "title": { "mr": "सामाजिक कार्याबद्दल विशेष सन्मान", "en": "Special Honor for Social Work" },
+    "date": "२०२३",
+    "dateEn": "2023",
+    "summary": { "mr": "गरजू रुग्णांना मदत व सामाजिक उपक्रमांसाठी विशेष सन्मान प्रदान.", "en": "Special honor awarded for helping needy patients and social initiatives." },
+    "content": { "mr": "गरजू रुग्णांना मदत व विविध सामाजिक उपक्रमांसाठी विशेष सन्मान प्रदान करण्यात आला. हा सन्मान समाजाच्या सेवेची पावती आहे.", "en": "A special honor was awarded for helping needy patients and various social initiatives. This honor is a recognition of service to society." },
+    "image": "/asset/WhatsApp Image 2026-11-27 at 5.58.09 PM (2).jpeg",
+    "category": { "mr": "सन्मान", "en": "Award" },
+    "featured": true
+  }
+]

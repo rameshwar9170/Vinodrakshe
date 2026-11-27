@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "मुख्यपृष्ठ",
+    "about": "माहिती",
+    "samajkarya": "समाजकार्य",
+    "gallery": "गॅलरी",
+    "news": "बातम्या",
+    "events": "कार्यक्रम",
+    "contact": "संपर्क",
+    "help": "मदत मागा"
+  },
+  "hero": {
+    "cta_learn": "अधिक जाणून घ्या",
+    "cta_contact": "संपर्क करा",
+    "scroll": "खाली स्क्रोल करा"
+  },
+  "sections": {
+    "pillars": "नेतृत्वाचे स्तंभ",
+    "about": "परिचय",
+    "timeline": "राजकीय प्रवास",
+    "samajkarya": "समाजकार्य",
+    "news": "ताज्या बातम्या",
+    "gallery": "फोटो गॅलरी",
+    "contact": "संपर्क करा",
+    "events": "आगामी कार्यक्रम",
+    "volunteer": "स्वयंसेवक व्हा"
+  },
+  "stats": {
+    "years_service": "वर्षे सेवा",
+    "patients_helped": "रुग्णांना मदत",
+    "students_mobiles": "विद्यार्थ्यांना मोबाईल",
+    "villages_served": "गावांमध्ये सेवा"
+  },
+  "buttons": {
+    "read_more": "अधिक वाचा",
+    "view_all": "सर्व पहा",
+    "submit": "पाठवा",
+    "whatsapp": "WhatsApp वर संपर्क",
+    "share": "शेअर करा",
+    "back": "परत जा",
+    "volunteer": "स्वयंसेवक नोंदणी"
+  },
+  "form": {
+    "name": "पूर्ण नाव",
+    "phone": "फोन नंबर",
+    "email": "ईमेल",
+    "message": "संदेश",
+    "issue_type": "समस्येचा प्रकार",
+    "issue_types": {
+      "general": "सामान्य चौकशी",
+      "complaint": "तक्रार",
+      "help": "मदत हवी",
+      "suggestion": "सुचवणी",
+      "other": "इतर"
+    },
+    "submit": "पाठवा",
+    "success": "तुमचा संदेश पाठवला गेला! लवकरच संपर्क केला जाईल.",
+    "error": "काहीतरी चुकले. पुन्हा प्रयत्न करा.",
+    "required": "हे आवश्यक आहे",
+    "invalid_phone": "वैध फोन नंबर टाका",
+    "invalid_email": "वैध ईमेल टाका"
+  },
+  "samajkarya": {
+    "stories_title": "बदललेल्या जीवनांच्या कहाण्या",
+    "consent_note": "व्यक्तींच्या संमतीने माहिती प्रकाशित.",
+    "category": "प्रकार",
+    "location": "स्थान",
+    "age": "वय",
+    "condition": "आजार"
+  },
+  "gallery": {
+    "all": "सर्व",
+    "events": "कार्यक्रम",
+    "samajkarya": "समाजकार्य",
+    "rally": "जनसभा",
+    "close": "बंद करा"
+  },
+  "contact": {
+    "address_label": "कार्यालय पत्ता",
+    "phone_label": "फोन",
+    "email_label": "ईमेल",
+    "map_label": "नकाशा"
+  },
+  "footer": {
+    "rights": "सर्व हक्क राखीव.",
+    "made_with": "❤️ महाराष्ट्रासाठी बनवले",
+    "quick_links": "त्वरित दुवे",
+    "follow": "आम्हाला फॉलो करा",
+    "disclaimer": "या संकेतस्थळावरील माहिती केवळ माहितीसाठी आहे."
+  },
+  "not_found": {
+    "title": "पान सापडले नाही",
+    "message": "तुम्ही शोधत असलेले पान अस्तित्वात नाही.",
+    "home": "मुख्यपृष्ठावर जा"
+  },
+  "admin": {
+    "login": "लॉगिन",
+    "password": "पासवर्ड",
+    "logout": "लॉगआउट",
+    "dashboard": "डॅशबोर्ड",
+    "news": "बातम्या",
+    "gallery": "गॅलरी",
+    "stories": "कहाण्या",
+    "events": "कार्यक्रम",
+    "add": "नवीन जोडा",
+    "edit": "बदला",
+    "delete": "हटवा",
+    "save": "जतन करा",
+    "cancel": "रद्द करा"
+  }
+}
